@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            text-decoration: none;
+            flex-wrap: wrap;
+        }
+
+         body{
+           font-family: Arial, Helvetica, sans-serif;
+           background-color: antiquewhite;
+           margin: 0;
+           padding: 0;
+        }
+
+        header{
+            background-color: #ff6f61;
+            color: #fff;
+            text-align: center;
+            padding: 20px 0;
+            height: 350px;
+            background-image: url('ac.jpg');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        nav{
+            margin-bottom: 20px;
+        }
+
+        nav ul{
+            display: flex; 
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            list-style: none;
+        }
+
+        nav ul li{
+             display: inline-flex;
+             align-items: center;
+             justify-content: center;
+             padding: 15px 30px;
+             margin: 10px;
+             border-radius: 8px;
+             font-weight: 600;
+             transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+             position: relative;
+             overflow: hidden;
+             border: none;
+             min-width: 180px;
+             box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+             border: 2px solid #0066cc;
+             background: #fff;
+        }
+            nav ul li:hover {
+            background: #e6f2ff;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0,102,204,0.2);
+            }
+
+         nav ul li a{
+            
+            color: #0066cc;
+           
+         }
+
+        
+        .container {
+            max-width: 1200px;          
+            margin: 20px auto;
+            gap: 20px;
+            padding: 20px;
+            font-family: cursive;
+            background-color: #f8f8f8;
+            margin: 0;
+            padding: 40px;
+        }
+
+        section{
+            background-color: white;
+            border-radius: 1px;
+            margin: auto;
+            margin-bottom: 20px;
+            padding: 20px;
+            box-shadow: 0 4px 8px black;
+            overflow: hidden;
+            transition: transform  0.4s;
+        }
+        #Services{
+            background-color: #f0faff;
+        }
+
+        .home,.service {
+
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+            gap: 20px;
+        }
+
+        .home-item, .service-item {
+            background-color: white;
+            border: 2px solid brown;
+            overflow: hidden;
+            text-align: center;
+            color: red;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px black;
+        }
+
+        .service-item{
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        .home-item:hover{
+           transform: scale(1.04);
+            background-color: #f8f8f8;  
+        }
+
+        .service-item a{
+            background-color: rgb(49, 67, 21);
+            border-radius: 10px;
+            color: white;
+            padding: 10px;
+        }
+
+        .service-item a:hover{
+            background: #e6f2ff;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0,102,204,0.2);
+            border: 2px solid #0066cc;
+            color: #0066cc;
+        }
+        img{
+            width: 100%;
+            object-fit: cover;
+            height: 300px;
+        }
+
+        h2,h3,p{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+           color: #222;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+
+        #contact{
+            text-align: center;
+        }
+
+        form{
+            background-color: beige;
+            display: flex;
+            flex-direction: column;
+            
+            align-items: center;
+            justify-content: center;
+            margin-top: 20px;
+            gap: 20px;
+            padding-bottom: 20px;
+            
+        }
+
+        form input{
+            width: 600px;
+            height: 40px;
+            box-shadow: 0 4px 12px white;
+            padding-left: 10px;
+            border: none;
+            border-radius: 5px;
+            outline: none;
+            font-size: 18px;
+        }
+        textarea{
+             width: 600px;
+            height: 80px;
+            box-shadow: 0 4px 2px white;
+            padding-left: 10px;
+            border: none;
+            border-radius: 5px;
+            resize: none;
+            outline: none;
+            font-size: 18px;
+            
+        }
+
+        button{
+            width: 30%;
+            border: none;
+            padding: 15px;
+            background-color: rgb(49, 67, 21);
+            border-radius: 10px;
+            color: white;
+            text-align: center;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+     <header>
+        <div>
+            <h1>Welcome to AC solution Shop</h1>
+            <span>Order your favorite Ac and it will be delivered without any stress</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#Services">Services</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <section id="home">
+            <h2>AC Sources</h2>
+            <div class="home">
+                <div class="home-item" title="Product Card" >
+                    <img src="https://plus.unsplash.com/premium_photo-1679943423706-570c6462f9a4?q=80&w=705&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D alt="not available for u">
+                    <h3>Hissense</h3>
+                    <p>High quality Ac with efficient power usage.</p>
+                    <p><strong style="color: #ff6f61;">Price: $1000</strong></p>
+                </div>
+                <div class="home-item" title="Product Card">
+                    <img src="https://plus.unsplash.com/premium_photo-1682088021638-01fdf53d147e?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="not available for u">
+                    <h3>Nassco</h3>
+                    <p>A smart Air condition with flexible user experience</p>
+                    <p><strong style="color: #ff6f61;">Price: $81000</strong></p>
+                </div>
+                <div class="home-item" title="Product Card">
+                    <img src="&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fHBob25lfGVufDB8fDB8fHww" alt="Not available for u">
+                    <h3>SAMSUNG</h3>
+                    <p>One of the powerful Ac with all the features customers needs</p>
+                    <p><strong style="color: #ff6f61;">Price: $801000</strong></p>
+                </div>
+            </div>
+        </section>
+
+        <section id="Services">
+            <h2>Our provided Services</h2>
+            <div class="service">
+                <div class="service-item">
+                    <h3>AC installation</h3>
+                    <p>Are you looking for AC installation expert ? We got you covered 😂</p>
+                    <a href="#contact"> Contact Us 📞</a>
+                </div>
+                <div class="service-item">
+                    <h3>AC repair</h3>
+                    <p>Are your Ac unit faulty ? Don't worry we got you covered</p>
+                    <a href="#contact"> Contact Us 📞</a>
+                </div>
+                <div class="service-item">
+                    <h3>AC Maintainance</h3>
+                    <p>Do you want do maintenance on your Ac unit? Don't worry we got you covered</p>
+                    <a href="#contact"> Contact Us 📞</a>
+                </div>
+            </div>
+        </section>
+        <section id="about">
+            <h2>About Us</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Adipisci, amet. Eum atque possimus eius incidunt fugit voluptate id commodi. Ratione soluta non quae, aut fugiat iure sit voluptatum doloribus ipsum magni nam perferendis aperiam laboriosam modi rem quos velit nihil, omnis dolorum dicta vel. Numquam quod ipsa, iusto dolore aperiam quo officiis minima porro reprehenderit tempora, odit illum recusandae atque quaerat, magni voluptates dolor dignissimos. Natus distinctio necessitatibus aliquid unde ut eaque dignissimos vitae excepturi iste ex aliquam nostrum commodi mollitia quaerat eius recusandae iure optio, molestias expedita, nobis tempore. Suscipit, commodi soluta. Fugit veritatis explicabo iste laudantium, ex animi?</p>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <p>If you have any questions or feedback, please reach out to us:</p>
+            <address>
+                Email: <a href="mailto:tech@CoolFixAc.com">tech@CoolFixAc.com</a><br>
+                Phone: <a href="tel:+123456789">+233 5303 43250 📞</a>
+            </address>
+
+            <div class="form">
+                    <form action="">
+                    <h2>Send us message</h2>
+                    <input type="text" placeholder="Your name">
+                    <input type="text" placeholder="Your e-mail or phone number">
+                    <input type="text" placeholder="Subject">
+                    <textarea name="" id="" placeholder="your message"></textarea>
+                    <button>Send Message</button>
+                </form>
+            </div>    
+        </section>
+    </div>
+
+    <footer>
+        
+        <p>&copy; 2025 AC solution. All right reserve</p>
+    </footer>
+</body>
+</html>
